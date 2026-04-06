@@ -66,7 +66,7 @@ The system allows different types of users to interact with financial data based
 
 ### 1. Clone Repository
 
-git clone https://github.com/your-username/finance-dashboard-backend.git
+git clone https://github.com/PoojithaJN/Finance-Dashboard.git
 
 cd finance-dashboard-backend
 
